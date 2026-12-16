@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Etalase QR: Halaman Toko Setelah Scan Stand | RCVANCO</title>
+<meta name="description" content="Coba langsung demo Etalase QR dari RCVANCO: halaman toko yang terbuka saat pelanggan tap NFC atau scan QR di stand. Ulasan Google, menu, QRIS, Wi-Fi tamu, dan kritik saran.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://rcvanco.netlify.app/">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" href="https://rcvanco.com/qris-all-in-one/rcv-logo-black.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RCVANCO">
+<meta property="og:title" content="Demo Etalase QR | RCVANCO">
+<meta property="og:description" content="Coba halaman toko yang dilihat pelanggan setelah tap atau scan stand Kartu Google Review + QRIS.">
+<meta property="og:url" content="https://rcvanco.netlify.app/">
+<meta property="og:image" content="https://rcvanco.com/qris-all-in-one/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://rcvanco.netlify.app/#page","url":"https://rcvanco.netlify.app/","name":"Demo Etalase QR dari RCVANCO","inLanguage":"id-ID","publisher":{"@id":"https://rcvanco.com/#org"},"about":{"@type":"Product","name":"Kartu Google Review · QRIS All in One","url":"https://rcvanco.com/qris-all-in-one/","brand":{"@type":"Brand","name":"RCVANCO"}}},
+{"@type":"Organization","@id":"https://rcvanco.com/#org","name":"RCVANCO","url":"https://rcvanco.com/"}
+]}
+</script>
+<style>
+:root{--ink:#0c0c0d;--gold:#d4a017;--gold-g:linear-gradient(135deg,#fff3c4,#f7d774 25%,#d4a017 60%,#a8770f);--line:rgba(212,160,23,.28);--soft:#c6c6c8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Archivo",system-ui,sans-serif;background:radial-gradient(800px 400px at 15% -10%,rgba(212,160,23,.22),transparent 70%),var(--ink);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Archivo Black"}
+.brand img{height:22px;filter:invert(1)}
+.top a.lnk{font-weight:600;font-size:14px;text-decoration:none;opacity:.85}
+.hero{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:start;padding:40px 0 64px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f7d774}
+h1{font-family:"Archivo Black";font-size:clamp(32px,4.8vw,52px);line-height:1.06;margin:12px 0 16px}
+h1 span{background:var(--gold-g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--soft);font-size:18px;max-width:54ch}
+.how{margin-top:28px;display:grid;gap:12px}
+.how div{display:flex;gap:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.how b{font-family:"Archivo Black";color:#f7d774;font-size:20px;line-height:1.2}
+.how p{color:var(--soft);font-size:15px}
+.how strong{color:#fff}
+.note{margin-top:18px;font-size:13px;color:#f3e3a8}
+/* phone */
+.phone{position:sticky;top:20px;width:100%;max-width:360px;margin:0 auto;border-radius:38px;border:10px solid #1b1b1d;background:#f6f3ec;color:#0c0c0d;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.ph-top{background:var(--ink);color:#fff;padding:22px 18px 18px;text-align:center}
+.ph-top .lg{width:56px;height:56px;border-radius:16px;margin:0 auto 8px;background:var(--gold-g);display:grid;place-items:center;color:var(--ink);font-family:"Archivo Black";font-size:18px}
+.ph-top h2{font-size:18px}
+.ph-top small{color:#bdbdc0}
+.demo-badge{display:inline-block;margin-top:6px;font-size:10px;font-weight:700;letter-spacing:.12em;background:#d4a017;color:var(--ink);border-radius:999px;padding:3px 8px}
+.tabs{display:flex;background:#fff;border-bottom:1px solid #e6e1d4;overflow-x:auto}
+.tabs button{flex:1 0 auto;border:0;background:none;padding:12px 12px;font:600 13px "Archivo",system-ui,sans-serif;color:#77777c;cursor:pointer;border-bottom:2px solid transparent}
+.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--gold)}
+.pane{display:none;padding:16px;min-height:360px}
+.pane.on{display:block}
+.big{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1px solid #e6e1d4;border-radius:14px;padding:13px 14px;margin-bottom:10px;font:600 14px "Archivo",system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.big.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+.big i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#f3ead2;flex:0 0 30px}
+.big.main i{background:var(--gold-g)}
+.mi{display:flex;gap:10px;background:#fff;border:1px solid #e6e1d4;border-radius:12px;padding:10px;margin-bottom:8px}
+.mi .ic{width:52px;height:52px;border-radius:10px;flex:0 0 52px}
+.mi b{font-size:14px}.mi small{display:block;color:#77777c;font-size:12px}
+.mi .pr{margin-left:auto;font-weight:700;font-size:13px;white-space:nowrap}
+.promo{background:#fff4d6;border:1px dashed #d4a017;border-radius:12px;padding:10px 12px;font-size:13px;margin-bottom:10px}
+.qris{background:#fff;border:1px solid #e6e1d4;border-radius:14px;padding:16px;text-align:center}
+.qbox{width:180px;height:180px;margin:10px auto;border-radius:10px;border:2px dashed #b9b4a6;display:grid;place-items:center;color:#77777c;font-size:12px;padding:16px;background:repeating-linear-gradient(45deg,#faf8f3 0 8px,#f1ede3 8px 16px)}
+.wifi{background:#fff;border:1px solid #e6e1d4;border-radius:14px;padding:16px;font-size:14px}
+.wifi code{display:inline-block;background:#f3ead2;border-radius:6px;padding:2px 8px;font-weight:700;margin-top:4px}
+textarea{width:100%;min-height:110px;border:1px solid #d9d3c3;border-radius:12px;padding:10px;font:14px "Archivo",system-ui,sans-serif;resize:vertical}
+.send{margin-top:8px;width:100%;border:0;border-radius:12px;padding:12px;background:var(--ink);color:#fff;font:700 14px "Archivo",system-ui,sans-serif;cursor:pointer}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.stamps span{aspect-ratio:1;border-radius:50%;border:2px dashed #cfc8b6;display:grid;place-items:center;font-size:14px}
+.stamps span.f{background:var(--gold-g);border:0}
+.small{font-size:12px;color:#77777c}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#fff;color:var(--ink);padding:12px 16px;border-radius:12px;font-size:14px;max-width:92vw;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.toast.on{opacity:1}
+section{padding:56px 0;border-top:1px solid rgba(255,255,255,.08)}
+h2.s{font-family:"Archivo Black";font-size:clamp(24px,3.2vw,34px)}
+.owner{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:24px}
+.owner div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:20px}
+.owner h3{font-size:16px;margin-bottom:4px}.owner p{color:var(--soft);font-size:14px}
+.cta{text-align:center}
+.cta p{color:var(--soft);max-width:54ch;margin:10px auto 22px}
+.btn-gold{display:inline-block;background:var(--gold-g);color:var(--ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;margin:4px}
+.btn-ghost{display:inline-block;border:1px solid var(--line);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;margin:4px}
+footer{padding:26px 0;text-align:center;font-size:13px;color:rgba(255,255,255,.55)}
+footer a{color:#fff}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.phone{position:static}}
+@media(max-width:640px){.brand span{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://rcvanco.netlify.app/"><img src="https://rcvanco.com/qris-all-in-one/rcv-logo-black.svg" alt="RCV" width="126" height="22"><span>Demo Etalase QR</span></a>
+  <a class="lnk" href="https://rcvanco.com/qris-all-in-one/">Produk &amp; harga →</a>
+</div></header>
+
+<main class="wrap hero">
+  <div>
+    <span class="tag">Coba sendiri · tanpa install</span>
+    <h1>Ini yang dilihat pelanggan <span>setelah tap stand Anda.</span></h1>
+    <p class="lead">Stand Kartu Google Review + QRIS dari RCVANCO berisi chip NFC dan kode QR. Saat pelanggan menempelkan HP atau memindai QR, terbuka halaman toko seperti contoh ini. Silakan klik tab dan tombolnya.</p>
+    <div class="how">
+      <div><b>1</b><p><strong>Pelanggan tap atau scan.</strong> Cukup tempelkan HP ke stand (NFC) atau arahkan kamera ke QR. Tidak perlu install aplikasi.</p></div>
+      <div><b>2</b><p><strong>Halaman toko terbuka.</strong> Tombol ulasan Google ada paling atas, lalu menu, QRIS, Wi-Fi tamu, dan media sosial toko.</p></div>
+      <div><b>3</b><p><strong>Pemilik memantau dari dashboard.</strong> Jumlah kunjungan, klik ulasan, dan kritik saran masuk ke dashboard Etalase QR.</p></div>
+    </div>
+    <p class="note">Halaman contoh ini adalah demo dengan toko fiktif "Kedai Contoh". Tombolnya tidak mengirim apa pun.</p>
+  </div>
+
+  <div class="phone" aria-label="Demo halaman toko Etalase QR">
+    <div class="ph-top">
+      <div class="lg">KC</div>
+      <h2>Kedai Contoh</h2>
+      <small>Kopi &amp; makanan ringan</small><br>
+      <span class="demo-badge">DEMO · TOKO FIKTIF</span>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-p="home">Beranda</button>
+      <button role="tab" aria-selected="false" data-p="menu">Menu</button>
+      <button role="tab" aria-selected="false" data-p="bayar">Bayar</button>
+      <button role="tab" aria-selected="false" data-p="saran">Saran</button>
+      <button role="tab" aria-selected="false" data-p="loyal">Stempel</button>
+    </div>
+    <div class="pane on" id="home" role="tabpanel">
+      <button class="big main" data-demo="membuka halaman tulis ulasan Google milik toko"><i>★</i>Tulis ulasan di Google</button>
+      <button class="big" data-tab="menu"><i>☕</i>Lihat menu &amp; promo</button>
+      <button class="big" data-tab="bayar"><i>▦</i>Bayar dengan QRIS</button>
+      <button class="big" data-wifi><i>📶</i>Wi-Fi tamu</button>
+      <button class="big" data-demo="membuka Google Maps toko"><i>📍</i>Lokasi di Google Maps</button>
+      <button class="big" data-demo="membuka Instagram, TikTok, atau WhatsApp toko"><i>💬</i>Instagram · TikTok · WhatsApp</button>
+      <div class="wifi" id="wifi" hidden>Nama jaringan: <code>KedaiContoh-Tamu</code><br>Kata sandi: <code>contoh123</code><div class="small" style="margin-top:6px">Di toko asli, info ini bisa Anda ganti dari dashboard.</div></div>
+    </div>
+    <div class="pane" id="menu" role="tabpanel">
+      <div class="promo"><b>Promo:</b> setiap Senin, kopi susu ukuran besar harga reguler.</div>
+      <div class="mi"><div class="ic" style="background:linear-gradient(135deg,#e8d5bd,#a67c52)"></div><div><b>Kopi susu aren</b><small>Espresso, susu, gula aren</small></div><span class="pr">Rp18.000</span></div>
+      <div class="mi"><div class="ic" style="background:linear-gradient(135deg,#f3dcb2,#c98b3f)"></div><div><b>Roti bakar cokelat</b><small>Cokelat dan keju</small></div><span class="pr">Rp15.000</span></div>
+      <div class="mi"><div class="ic" style="background:linear-gradient(135deg,#d7e7c8,#6e9a4f)"></div><div><b>Es teh lemon</b><small>Segar, tidak terlalu manis</small></div><span class="pr">Rp10.000</span></div>
+      <div class="mi"><div class="ic" style="background:linear-gradient(135deg,#f2c7a5,#b5653a)"></div><div><b>Kentang goreng</b><small>Saus sambal dan mayones</small></div><span class="pr">Rp14.000</span></div>
+      <p class="small">Foto, harga, dan promo diatur pemilik dari dashboard.</p>
+    </div>
+    <div class="pane" id="bayar" role="tabpanel">
+      <div class="qris">
+        <b>QRIS diterima</b>
+        <div class="qbox">Contoh tampilan. Di toko asli, di sini tampil kode QRIS milik toko.</div>
+        <p class="small">Bisa dibayar dengan aplikasi bank dan dompet digital yang mendukung QRIS.</p>
+      </div>
+    </div>
+    <div class="pane" id="saran" role="tabpanel">
+      <b style="font-size:15px">Kritik &amp; saran</b>
+      <p class="small" style="margin:4px 0 10px">Masukan dikirim langsung ke dashboard pemilik toko.</p>
+      <textarea aria-label="Tulis kritik dan saran" placeholder="Contoh: kopinya enak, tapi antre agak lama saat jam makan siang."></textarea>
+      <button class="send" data-demo="mengirim masukan ke dashboard pemilik toko">Kirim masukan</button>
+    </div>
+    <div class="pane" id="loyal" role="tabpanel">
+      <b style="font-size:15px">Kartu stempel pelanggan</b>
+      <p class="small" style="margin-top:4px">Stempel diberikan kasir untuk setiap pembelian. Kumpulkan 10 stempel untuk satu kopi gratis.</p>
+      <div class="stamps"><span class="f">✓</span><span class="f">✓</span><span class="f">✓</span><span class="f">✓</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>☕</span></div>
+      <p class="small">Stempel dihitung dari pembelian, bukan dari ulasan.</p>
+    </div>
+  </div>
+</main>
+
+<section><div class="wrap">
+  <h2 class="s">Yang didapat pemilik toko</h2>
+  <div class="owner">
+    <div><h3>Statistik kunjungan</h3><p>Lihat berapa kali stand di-tap atau di-scan dan berapa yang membuka halaman ulasan Google, per cabang.</p></div>
+    <div><h3>Ganti link tanpa cetak ulang</h3><p>Isi halaman dan tujuan link bisa diubah kapan saja dari dashboard. Stand dan QR tetap sama.</p></div>
+    <div><h3>Kritik &amp; saran langsung</h3><p>Masukan pelanggan masuk ke dashboard, sehingga Anda bisa memperbaiki layanan lebih cepat.</p></div>
+    <div><h3>Chip NFC tanpa data pribadi</h3><p>Chip di stand hanya menyimpan link. Tidak ada data pelanggan yang disimpan di chip.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap cta">
+  <h2 class="s">Pasang di meja kasir Anda</h2>
+  <p>Detail produk, harga stand, dan biaya langganan ada di halaman resmi Kartu Google Review + QRIS All in One.</p>
+  <a class="btn-gold" href="https://rcvanco.com/qris-all-in-one/">Lihat produk &amp; harga</a>
+  <a class="btn-ghost" href="https://wa.me/628218283425?text=Halo%20RCV%2C%20saya%20sudah%20coba%20demo%20Etalase%20QR%20dan%20mau%20tanya." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap">Demo interaktif dari <a href="https://rcvanco.com/">RCVANCO</a> · Room Creative Vanco · <a href="https://rcvanco.com/tentang/">Tentang</a> · <a href="https://rcvanco.blogspot.com/2026/12/cara-menambah-ulasan-google-untuk-kafe.html">Tips menambah ulasan Google</a></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const toast=document.getElementById('toast');let th;
+function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(th);th=setTimeout(()=>toast.classList.remove('on'),3400)}
+function show(id){document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===id));document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===id))}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.p)));
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+document.querySelectorAll('[data-demo]').forEach(b=>b.addEventListener('click',()=>say('Demo: di toko asli, tombol ini '+b.dataset.demo+'.')));
+document.querySelector('[data-wifi]').addEventListener('click',()=>{const w=document.getElementById('wifi');w.hidden=!w.hidden});
+</script>
+</body>
+</html>
